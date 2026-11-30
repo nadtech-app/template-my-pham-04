@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // vendored theme scripts mirrored from the source site
+    "public/assets/**",
   ]),
 ]);
 
