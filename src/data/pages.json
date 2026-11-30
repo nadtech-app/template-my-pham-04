@@ -5401,37 +5401,37 @@
     "items": [
      {
       "title": "Shop Feed 1",
-      "href": "nuoc-hoa-nam",
+      "href": "/nuoc-hoa-nam",
       "image": "/images/shop_1.webp",
       "price": ""
      },
      {
       "title": "Shop Feed 2",
-      "href": "nuoc-hoa-nu",
+      "href": "/nuoc-hoa-nu",
       "image": "/images/shop_2.webp",
       "price": ""
      },
      {
       "title": "Shop Feed 3",
-      "href": "nuoc-hoa-unisex",
+      "href": "/nuoc-hoa-unisex",
       "image": "/images/shop_3.webp",
       "price": ""
      },
      {
       "title": "Shop Feed 4",
-      "href": "nuoc-hoa-mini",
+      "href": "/nuoc-hoa-mini",
       "image": "/images/shop_4.webp",
       "price": ""
      },
      {
       "title": "Shop Feed 5",
-      "href": "nuoc-hoa-chiet-nam",
+      "href": "/collections/all",
       "image": "/images/shop_5.webp",
       "price": ""
      },
      {
       "title": "Shop Feed 6",
-      "href": "san-pham-noi-bat",
+      "href": "/collections/all",
       "image": "/images/shop_6.webp",
       "price": ""
      }
