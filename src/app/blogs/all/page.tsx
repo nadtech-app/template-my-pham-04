@@ -1,2 +1,7 @@
-import { SitePage } from "@/components/sites/sudes/SitePage";
-export default function Page() { return <SitePage slug="blogs/all" />; }
+import { ClonedPageView, pageMetadata } from "@/components/ClonedPageView";
+
+export const metadata = pageMetadata("/blogs/all");
+
+export default function Page() {
+  return <ClonedPageView path="/blogs/all" />;
+}
